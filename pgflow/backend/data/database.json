@@ -1,0 +1,966 @@
+{
+  "pgs": [
+    {
+      "id": "pg_1",
+      "name": "Green Nest PG",
+      "address": "12, Sector 45, Gurugram, HR"
+    },
+    {
+      "id": "pg_2",
+      "name": "Sai Residency PG",
+      "address": "245, HSR Layout Sector 3, Bengaluru, KA"
+    },
+    {
+      "id": "pg_3",
+      "name": "Comfort Stay PG",
+      "address": "45A, Phase 2, Hinjewadi, Pune, MH"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "room_101",
+      "pgId": "pg_1",
+      "roomNumber": "101",
+      "capacity": 2,
+      "occupied": 2,
+      "rent": 8000
+    },
+    {
+      "id": "room_102",
+      "pgId": "pg_1",
+      "roomNumber": "102",
+      "capacity": 3,
+      "occupied": 2,
+      "rent": 7000
+    },
+    {
+      "id": "room_201",
+      "pgId": "pg_1",
+      "roomNumber": "201",
+      "capacity": 2,
+      "occupied": 1,
+      "rent": 8500
+    },
+    {
+      "id": "room_202",
+      "pgId": "pg_1",
+      "roomNumber": "202",
+      "capacity": 1,
+      "occupied": 1,
+      "rent": 12000
+    },
+    {
+      "id": "room_301",
+      "pgId": "pg_2",
+      "roomNumber": "301",
+      "capacity": 2,
+      "occupied": 2,
+      "rent": 9000
+    },
+    {
+      "id": "room_302",
+      "pgId": "pg_2",
+      "roomNumber": "302",
+      "capacity": 4,
+      "occupied": 3,
+      "rent": 6000
+    },
+    {
+      "id": "room_401",
+      "pgId": "pg_2",
+      "roomNumber": "401",
+      "capacity": 2,
+      "occupied": 2,
+      "rent": 9500
+    },
+    {
+      "id": "room_402",
+      "pgId": "pg_2",
+      "roomNumber": "402",
+      "capacity": 1,
+      "occupied": 0,
+      "rent": 14000
+    },
+    {
+      "id": "room_501",
+      "pgId": "pg_3",
+      "roomNumber": "101",
+      "capacity": 2,
+      "occupied": 1,
+      "rent": 7500
+    },
+    {
+      "id": "room_502",
+      "pgId": "pg_3",
+      "roomNumber": "102",
+      "capacity": 3,
+      "occupied": 2,
+      "rent": 6500
+    },
+    {
+      "id": "room_503",
+      "pgId": "pg_3",
+      "roomNumber": "201",
+      "capacity": 2,
+      "occupied": 2,
+      "rent": 8000
+    },
+    {
+      "id": "room_1783330469537",
+      "pgId": "pg_1",
+      "roomNumber": "102",
+      "capacity": 1,
+      "rent": 8000,
+      "occupied": 0
+    }
+  ],
+  "tenants": [
+    {
+      "id": "t_1",
+      "name": "Rahul Sharma",
+      "phone": "9876543210",
+      "aadhaar": "1234-5678-9012",
+      "joiningDate": "2025-08-15",
+      "pgId": "pg_1",
+      "roomId": "room_101",
+      "rentAmount": 8000,
+      "deposit": 16000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_2",
+      "name": "Aryan Goel",
+      "phone": "9812345678",
+      "aadhaar": "2345-6789-0123",
+      "joiningDate": "2025-09-01",
+      "pgId": "pg_1",
+      "roomId": "room_101",
+      "rentAmount": 8000,
+      "deposit": 16000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_4",
+      "name": "Aman Verma",
+      "phone": "9765432109",
+      "aadhaar": "4567-8901-2345",
+      "joiningDate": "2026-02-05",
+      "pgId": "pg_1",
+      "roomId": "room_102",
+      "rentAmount": 7000,
+      "deposit": 14000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_5",
+      "name": "Neha Gupta",
+      "phone": "9543210987",
+      "aadhaar": "5678-9012-3456",
+      "joiningDate": "2026-03-20",
+      "pgId": "pg_1",
+      "roomId": "room_201",
+      "rentAmount": 8500,
+      "deposit": 17000,
+      "dueDate": "10"
+    },
+    {
+      "id": "t_6",
+      "name": "Kabir Mehta",
+      "phone": "9432109876",
+      "aadhaar": "6789-0123-4567",
+      "joiningDate": "2025-10-15",
+      "pgId": "pg_1",
+      "roomId": "room_202",
+      "rentAmount": 12000,
+      "deposit": 24000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_7",
+      "name": "Vikram Singh",
+      "phone": "9321098765",
+      "aadhaar": "7890-1234-5678",
+      "joiningDate": "2025-05-01",
+      "pgId": "pg_2",
+      "roomId": "room_301",
+      "rentAmount": 9000,
+      "deposit": 18000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_8",
+      "name": "Rohan Joshi",
+      "phone": "9210987654",
+      "aadhaar": "8901-2345-6789",
+      "joiningDate": "2025-06-15",
+      "pgId": "pg_2",
+      "roomId": "room_301",
+      "rentAmount": 9000,
+      "deposit": 18000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_9",
+      "name": "Sneha Rao",
+      "phone": "9109876543",
+      "aadhaar": "9012-3456-7890",
+      "joiningDate": "2025-11-20",
+      "pgId": "pg_2",
+      "roomId": "room_302",
+      "rentAmount": 6000,
+      "deposit": 12000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_10",
+      "name": "Ananya Nair",
+      "phone": "9098765432",
+      "aadhaar": "0123-4567-8901",
+      "joiningDate": "2026-04-01",
+      "pgId": "pg_2",
+      "roomId": "room_302",
+      "rentAmount": 6000,
+      "deposit": 12000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_11",
+      "name": "Tanmay Bhatt",
+      "phone": "9988998899",
+      "aadhaar": "1234-1234-1234",
+      "joiningDate": "2026-05-10",
+      "pgId": "pg_2",
+      "roomId": "room_302",
+      "rentAmount": 6000,
+      "deposit": 12000,
+      "dueDate": "15"
+    },
+    {
+      "id": "t_12",
+      "name": "Ishaan Sen",
+      "phone": "9876987698",
+      "aadhaar": "2345-2345-2345",
+      "joiningDate": "2025-07-01",
+      "pgId": "pg_2",
+      "roomId": "room_401",
+      "rentAmount": 9500,
+      "deposit": 19000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_13",
+      "name": "Divya Das",
+      "phone": "9765976597",
+      "aadhaar": "3456-3456-3456",
+      "joiningDate": "2025-07-15",
+      "pgId": "pg_2",
+      "roomId": "room_401",
+      "rentAmount": 9500,
+      "deposit": 19000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_14",
+      "name": "Abhishek Roy",
+      "phone": "9654965496",
+      "aadhaar": "4567-4567-4567",
+      "joiningDate": "2026-02-10",
+      "pgId": "pg_3",
+      "roomId": "room_501",
+      "rentAmount": 7500,
+      "deposit": 15000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_15",
+      "name": "Ritu Phogat",
+      "phone": "9543954395",
+      "aadhaar": "5678-5678-5678",
+      "joiningDate": "2026-03-01",
+      "pgId": "pg_3",
+      "roomId": "room_502",
+      "rentAmount": 6500,
+      "deposit": 13000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_16",
+      "name": "Aditya Raj",
+      "phone": "9432943294",
+      "aadhaar": "6789-6789-6789",
+      "joiningDate": "2026-03-15",
+      "pgId": "pg_3",
+      "roomId": "room_502",
+      "rentAmount": 6500,
+      "deposit": 13000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_17",
+      "name": "Siddharth Sen",
+      "phone": "9321932193",
+      "aadhaar": "7890-7890-7890",
+      "joiningDate": "2025-12-01",
+      "pgId": "pg_3",
+      "roomId": "room_503",
+      "rentAmount": 8000,
+      "deposit": 16000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_18",
+      "name": "Karan Malhotra",
+      "phone": "9210921092",
+      "aadhaar": "8901-8901-8901",
+      "joiningDate": "2025-12-05",
+      "pgId": "pg_3",
+      "roomId": "room_503",
+      "rentAmount": 8000,
+      "deposit": 16000,
+      "dueDate": "5"
+    },
+    {
+      "id": "t_1783330899084",
+      "name": "anasuya",
+      "phone": "9876549876",
+      "aadhaar": "000111222333",
+      "joiningDate": "2026-07-06",
+      "pgId": "pg_1",
+      "roomId": "room_102",
+      "rentAmount": 8000,
+      "deposit": 3000,
+      "dueDate": "5"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_t_1_apr",
+      "tenantId": "t_1",
+      "month": "April 2026",
+      "amount": 8000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_1_may",
+      "tenantId": "t_1",
+      "month": "May 2026",
+      "amount": 8000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_1_jun",
+      "tenantId": "t_1",
+      "month": "June 2026",
+      "amount": 8000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_1_jul",
+      "tenantId": "t_1",
+      "month": "July 2026",
+      "amount": 8000,
+      "paymentDate": "2026-07-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_2_apr",
+      "tenantId": "t_2",
+      "month": "April 2026",
+      "amount": 8000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_2_may",
+      "tenantId": "t_2",
+      "month": "May 2026",
+      "amount": 8000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_2_jun",
+      "tenantId": "t_2",
+      "month": "June 2026",
+      "amount": 8000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_2_jul",
+      "tenantId": "t_2",
+      "month": "July 2026",
+      "amount": 8000,
+      "paymentDate": "2026-07-06",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_4_apr",
+      "tenantId": "t_4",
+      "month": "April 2026",
+      "amount": 7000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_4_may",
+      "tenantId": "t_4",
+      "month": "May 2026",
+      "amount": 7000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_4_jun",
+      "tenantId": "t_4",
+      "month": "June 2026",
+      "amount": 7000,
+      "paymentDate": "2026-07-08",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_t_4_jul",
+      "tenantId": "t_4",
+      "month": "July 2026",
+      "amount": 7000,
+      "paymentDate": "2026-07-07",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_t_5_apr",
+      "tenantId": "t_5",
+      "month": "April 2026",
+      "amount": 8500,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_5_may",
+      "tenantId": "t_5",
+      "month": "May 2026",
+      "amount": 8500,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_5_jun",
+      "tenantId": "t_5",
+      "month": "June 2026",
+      "amount": 8500,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_5_jul",
+      "tenantId": "t_5",
+      "month": "July 2026",
+      "amount": 8500,
+      "paymentDate": "2026-07-07",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_t_6_apr",
+      "tenantId": "t_6",
+      "month": "April 2026",
+      "amount": 12000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_6_may",
+      "tenantId": "t_6",
+      "month": "May 2026",
+      "amount": 12000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_6_jun",
+      "tenantId": "t_6",
+      "month": "June 2026",
+      "amount": 12000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_6_jul",
+      "tenantId": "t_6",
+      "month": "July 2026",
+      "amount": 12000,
+      "paymentDate": "2026-07-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_7_apr",
+      "tenantId": "t_7",
+      "month": "April 2026",
+      "amount": 9000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_7_may",
+      "tenantId": "t_7",
+      "month": "May 2026",
+      "amount": 9000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_7_jun",
+      "tenantId": "t_7",
+      "month": "June 2026",
+      "amount": 9000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_7_jul",
+      "tenantId": "t_7",
+      "month": "July 2026",
+      "amount": 9000,
+      "paymentDate": "2026-07-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_8_apr",
+      "tenantId": "t_8",
+      "month": "April 2026",
+      "amount": 9000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_8_may",
+      "tenantId": "t_8",
+      "month": "May 2026",
+      "amount": 9000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_8_jun",
+      "tenantId": "t_8",
+      "month": "June 2026",
+      "amount": 9000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_8_jul",
+      "tenantId": "t_8",
+      "month": "July 2026",
+      "amount": 9000,
+      "paymentDate": null,
+      "status": "Overdue",
+      "reminderTimestamp": "07 Jul 2026 at 07:07 pm"
+    },
+    {
+      "id": "pay_t_9_apr",
+      "tenantId": "t_9",
+      "month": "April 2026",
+      "amount": 6000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_9_may",
+      "tenantId": "t_9",
+      "month": "May 2026",
+      "amount": 6000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_9_jun",
+      "tenantId": "t_9",
+      "month": "June 2026",
+      "amount": 6000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_9_jul",
+      "tenantId": "t_9",
+      "month": "July 2026",
+      "amount": 6000,
+      "paymentDate": null,
+      "status": "Pending",
+      "reminderTimestamp": "07 Jul 2026 at 07:07 pm"
+    },
+    {
+      "id": "pay_t_10_apr",
+      "tenantId": "t_10",
+      "month": "April 2026",
+      "amount": 6000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_10_may",
+      "tenantId": "t_10",
+      "month": "May 2026",
+      "amount": 6000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_10_jun",
+      "tenantId": "t_10",
+      "month": "June 2026",
+      "amount": 6000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_10_jul",
+      "tenantId": "t_10",
+      "month": "July 2026",
+      "amount": 6000,
+      "paymentDate": null,
+      "status": "Pending"
+    },
+    {
+      "id": "pay_t_11_apr",
+      "tenantId": "t_11",
+      "month": "April 2026",
+      "amount": 6000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_11_may",
+      "tenantId": "t_11",
+      "month": "May 2026",
+      "amount": 6000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_11_jun",
+      "tenantId": "t_11",
+      "month": "June 2026",
+      "amount": 6000,
+      "paymentDate": "2026-07-08",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_t_11_jul",
+      "tenantId": "t_11",
+      "month": "July 2026",
+      "amount": 6000,
+      "paymentDate": "2026-07-07",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_t_12_apr",
+      "tenantId": "t_12",
+      "month": "April 2026",
+      "amount": 9500,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_12_may",
+      "tenantId": "t_12",
+      "month": "May 2026",
+      "amount": 9500,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_12_jun",
+      "tenantId": "t_12",
+      "month": "June 2026",
+      "amount": 9500,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_12_jul",
+      "tenantId": "t_12",
+      "month": "July 2026",
+      "amount": 9500,
+      "paymentDate": "2026-07-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_13_apr",
+      "tenantId": "t_13",
+      "month": "April 2026",
+      "amount": 9500,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_13_may",
+      "tenantId": "t_13",
+      "month": "May 2026",
+      "amount": 9500,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_13_jun",
+      "tenantId": "t_13",
+      "month": "June 2026",
+      "amount": 9500,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_13_jul",
+      "tenantId": "t_13",
+      "month": "July 2026",
+      "amount": 9500,
+      "paymentDate": null,
+      "status": "Pending",
+      "reminderTimestamp": "07 Jul 2026 at 06:51 pm"
+    },
+    {
+      "id": "pay_t_14_apr",
+      "tenantId": "t_14",
+      "month": "April 2026",
+      "amount": 7500,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_14_may",
+      "tenantId": "t_14",
+      "month": "May 2026",
+      "amount": 7500,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_14_jun",
+      "tenantId": "t_14",
+      "month": "June 2026",
+      "amount": 7500,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_14_jul",
+      "tenantId": "t_14",
+      "month": "July 2026",
+      "amount": 7500,
+      "paymentDate": "2026-07-07",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_t_15_apr",
+      "tenantId": "t_15",
+      "month": "April 2026",
+      "amount": 6500,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_15_may",
+      "tenantId": "t_15",
+      "month": "May 2026",
+      "amount": 6500,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_15_jun",
+      "tenantId": "t_15",
+      "month": "June 2026",
+      "amount": 6500,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_15_jul",
+      "tenantId": "t_15",
+      "month": "July 2026",
+      "amount": 6500,
+      "paymentDate": null,
+      "status": "Overdue"
+    },
+    {
+      "id": "pay_t_16_apr",
+      "tenantId": "t_16",
+      "month": "April 2026",
+      "amount": 6500,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_16_may",
+      "tenantId": "t_16",
+      "month": "May 2026",
+      "amount": 6500,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_16_jun",
+      "tenantId": "t_16",
+      "month": "June 2026",
+      "amount": 6500,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_16_jul",
+      "tenantId": "t_16",
+      "month": "July 2026",
+      "amount": 6500,
+      "paymentDate": null,
+      "status": "Pending"
+    },
+    {
+      "id": "pay_t_17_apr",
+      "tenantId": "t_17",
+      "month": "April 2026",
+      "amount": 8000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_17_may",
+      "tenantId": "t_17",
+      "month": "May 2026",
+      "amount": 8000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_17_jun",
+      "tenantId": "t_17",
+      "month": "June 2026",
+      "amount": 8000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_17_jul",
+      "tenantId": "t_17",
+      "month": "July 2026",
+      "amount": 8000,
+      "paymentDate": "2026-07-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_18_apr",
+      "tenantId": "t_18",
+      "month": "April 2026",
+      "amount": 8000,
+      "paymentDate": "2026-04-04",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_18_may",
+      "tenantId": "t_18",
+      "month": "May 2026",
+      "amount": 8000,
+      "paymentDate": "2026-05-03",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_18_jun",
+      "tenantId": "t_18",
+      "month": "June 2026",
+      "amount": 8000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_t_18_jul",
+      "tenantId": "t_18",
+      "month": "July 2026",
+      "amount": 8000,
+      "paymentDate": null,
+      "status": "Pending"
+    },
+    {
+      "id": "pay_1783330899090",
+      "tenantId": "t_1783330899084",
+      "month": "April 2026",
+      "amount": 8000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_1783330899093",
+      "tenantId": "t_1783330899084",
+      "month": "May 2026",
+      "amount": 8000,
+      "paymentDate": "2026-06-05",
+      "status": "Paid"
+    },
+    {
+      "id": "pay_1783330899095",
+      "tenantId": "t_1783330899084",
+      "month": "June 2026",
+      "amount": 8000,
+      "paymentDate": "2026-07-08",
+      "status": "Paid",
+      "reminderTimestamp": null,
+      "screenshotUrl": null
+    },
+    {
+      "id": "pay_1783330899096",
+      "tenantId": "t_1783330899084",
+      "month": "July 2026",
+      "amount": 8000,
+      "paymentDate": null,
+      "status": "Pending",
+      "screenshotUrl": null,
+      "reminderTimestamp": "08 Jul 2026 at 08:51 am"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "comp_2",
+      "tenantId": "t_9",
+      "title": "Water Issue",
+      "description": "No hot water in the morning in the 3rd floor bathrooms.",
+      "status": "Resolved",
+      "createdAt": "2026-07-05"
+    },
+    {
+      "id": "comp_3",
+      "tenantId": "t_15",
+      "title": "Cleaning Issue",
+      "description": "Room cleaning was skipped this week.",
+      "status": "Resolved",
+      "createdAt": "2026-06-28"
+    },
+    {
+      "id": "comp_4",
+      "tenantId": "t_5",
+      "title": "Electricity Issue",
+      "description": "AC power socket is sparking.",
+      "status": "Resolved",
+      "createdAt": "2026-07-06"
+    },
+    {
+      "id": "comp_1783332201840",
+      "status": "Resolved",
+      "createdAt": "2026-07-06",
+      "tenantId": "t_1783330899084",
+      "title": "Cleaning Issue",
+      "description": "qwerty"
+    }
+  ]
+}

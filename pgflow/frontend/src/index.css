@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.05) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(139, 92, 246, 0.05) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(244, 63, 94, 0.02) 0px, transparent 50%);
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-950;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-800 rounded-full hover:bg-slate-700 transition-colors;
+  }
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  @apply bg-slate-900/60 backdrop-blur-lg border border-slate-800/80 rounded-2xl shadow-xl;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-card {
+  @apply bg-slate-900/40 hover:bg-slate-900/60 border border-slate-800/60 hover:border-slate-700/60 rounded-xl transition-all duration-300;
+}
+
+.glass-input {
+  @apply bg-slate-950/60 border border-slate-800 focus:border-brand-500 rounded-xl px-4 py-2.5 text-slate-100 placeholder-slate-500 outline-none focus:ring-1 focus:ring-brand-500 transition-all;
+}
+
+/* Text glow */
+.glow-text {
+  text-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+}
+
+/* Animations */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.1; }
+  50% { opacity: 0.3; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes slide-in {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.4s ease-out forwards;
+}
+
+/* Custom styles for tables */
+.custom-table {
+  @apply w-full text-left border-collapse;
+}
+.custom-table th {
+  @apply text-xs font-semibold uppercase tracking-wider text-slate-400 py-3.5 px-4 bg-slate-900/80 border-b border-slate-800;
+}
+.custom-table td {
+  @apply py-4 px-4 border-b border-slate-800/60 align-middle;
+}
+.custom-table tr:hover td {
+  @apply bg-slate-900/20;
+}
