@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || (['localhost', '127.0.0.1'].includes(window.location.hostname) ? '/api' : 'https://pgflow-backend.onrender.com');
+const API_BASE = 'https://pgflow-backend.onrender.com/api';
 
 const handleResponse = async (response) => {
   if (!response.ok) {
