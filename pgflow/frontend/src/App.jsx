@@ -816,18 +816,20 @@ export default function App() {
                 ) : (
                   <div className="space-y-2">
                     <span className="text-[9px] text-slate-500 font-semibold block">Click to instantly login as:</span>
-                    <div className="grid grid-cols-2 gap-2">
-                      {tenants.slice(0, 4).map(t => (
-                        <button
-                          key={t.id || t._id}
-                          onClick={() => handleDemoTenantLogin(t)}
-                          className="p-2 bg-slate-900/40 hover:bg-slate-900/80 border border-slate-800 hover:border-slate-700 rounded-xl text-left text-xs transition-all cursor-pointer truncate"
-                          title={`Login as ${t.name}`}
-                        >
-                          <span className="font-bold text-slate-200 block truncate">{t.name}</span>
-                          <span className="text-[9px] text-slate-500">{t.phone}</span>
-                        </button>
-                      ))}
+                    <div className="max-h-36 overflow-y-auto pr-1 space-y-2 custom-scrollbar">
+                      <div className="grid grid-cols-2 gap-2">
+                        {tenants.map(t => (
+                          <button
+                            key={t.id || t._id}
+                            onClick={() => handleDemoTenantLogin(t)}
+                            className="p-2 bg-slate-900/40 hover:bg-slate-900/80 border border-slate-800 hover:border-slate-700 rounded-xl text-left text-xs transition-all cursor-pointer truncate"
+                            title={`Login as ${t.name}`}
+                          >
+                            <span className="font-bold text-slate-200 block truncate">{t.name}</span>
+                            <span className="text-[9px] text-slate-500">{t.phone}</span>
+                          </button>
+                        ))}
+                      </div>
                     </div>
                   </div>
                 )}

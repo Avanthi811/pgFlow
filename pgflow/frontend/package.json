@@ -4,10 +4,10 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "dev": "cross-env VITE_API_URL=https://pgflow-backend.onrender.com vite --host 127.0.0.1 --port 5173",
+    "build": "cross-env VITE_API_URL=https://pgflow-backend.onrender.com vite build",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-disable-directives --max-warnings 0",
+    "preview": "cross-env VITE_API_URL=https://pgflow-backend.onrender.com vite preview --host 127.0.0.1 --port 5173"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.3",
@@ -24,6 +24,7 @@
     "autoprefixer": "^10.4.19",
     "postcss": "^8.4.38",
     "tailwindcss": "^3.4.4",
-    "vite": "^5.2.11"
+    "vite": "^5.2.11",
+    "cross-env": "^7.0.3"
   }
 }
